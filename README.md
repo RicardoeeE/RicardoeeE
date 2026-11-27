@@ -22,13 +22,15 @@
 - **Reproducible como objetivo.** Lo que publico debe poder rehacerse desde el repo: datos, código y versiones.
 - **Documento el porqué.** Las decisiones importantes quedan escritas con su motivo, para quien venga después (yo incluido).
 - **Del dato al modelo.** Me interesa el recorrido completo: recoger el dato, limpiarlo, guardarlo bien y convertirlo en un modelo que explique o prediga.
+- **La IA, como herramienta propia.** Construyo mis propias herramientas con IA para estudiar y calcular. Lo que dan lo compruebo con pruebas, igual que el resto.
 
 ### Qué me interesa
 
-- **Gemelos digitales y modelos basados en datos.** Objetos físicos con un modelo vivo que se actualiza con medidas reales.
-- **Elementos finitos.** Lo que más me atrae ahora mismo. Estoy empezando y quiero llegar a combinarlo con gemelos digitales.
-- **Modelado estadístico y físico-matemático.** Incertidumbre, regresión, EDOs y simulación numérica: la base de todo lo anterior.
-- **Datos a escala.** Aprender a manejar grandes volúmenes (series temporales, sensores) sin perder la trazabilidad.
+- **Peritaje e ingeniería forense.** Análisis de fallos, investigación de accidentes de maquinaria e informes periciales.
+- **Cálculo estructural, CAD y soldadura.** Diseñar piezas que aguanten y que se puedan fabricar.
+- **Elementos finitos.** Lo próximo en lo que quiero formarme, para contrastarlo con el cálculo a mano.
+- **Modelado físico-matemático.** EDOs, simulación numérica e incertidumbre: la base de todo lo anterior.
+- **Hacia dónde voy.** Sectores naval, maquinaria industrial y mantenimiento; después del grado, máster en Ingeniería Industrial.
 
 ### Herramientas
 
