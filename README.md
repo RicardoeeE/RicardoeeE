@@ -9,10 +9,16 @@
 
 ### Proyectos
 
-<p align="center">
-<a href="https://ricardoeee.github.io/Modelo-laboratorio-electronica/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/Modelo-laboratorio-electronica-dark.svg"><img src="assets/tarjetas/Modelo-laboratorio-electronica-light.svg" alt="Lab Virtual de Electrónica: Osciloscopio, fuente, generador y protoboard simulados sobre equipos reales. 11 experimentos con medidas automáticas." width="49%"></picture></a> <a href="https://github.com/RicardoeeE/calculus-daily"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/calculus-daily-dark.svg"><img src="assets/tarjetas/calculus-daily-light.svg" alt="Calculus Daily: Práctica diaria de cálculo sin conexión: repaso espaciado FSRS, corrección con SymPy y 172 fichas de derivadas, integrales, parciales y EDOs." width="49%"></picture></a>
-<a href="https://github.com/RicardoeeE/deskglance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/deskglance-dark.svg"><img src="assets/tarjetas/deskglance-light.svg" alt="DeskGlance: Widgets en el espacio libre del escritorio de Windows 11: baterías (Logitech sin G HUB), sistema y uso de Claude Code." width="49%"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/math-plotter-dark.svg"><img src="assets/tarjetas/math-plotter-light.svg" alt="math-plotter: EDO con RK4 y eventos, raíces por bisección y Newton, integración de Gauss-Legendre y exportación de resultados." width="49%"></picture>
-</p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://ricardoeee.github.io/Modelo-laboratorio-electronica/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/Modelo-laboratorio-electronica-dark.svg"><img src="assets/tarjetas/Modelo-laboratorio-electronica-light.svg" alt="Lab Virtual de Electrónica: Osciloscopio, fuente, generador y protoboard simulados sobre equipos reales. 11 experimentos con medidas automáticas." width="100%"></picture></a><br><a href="https://ricardoeee.github.io/Modelo-laboratorio-electronica/"><b>Probar</b></a> &nbsp;·&nbsp; <a href="https://github.com/RicardoeeE/Modelo-laboratorio-electronica"><b>Código</b></a></td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/RicardoeeE/calculus-daily"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/calculus-daily-dark.svg"><img src="assets/tarjetas/calculus-daily-light.svg" alt="Calculus Daily: Práctica diaria de cálculo sin conexión: repaso espaciado FSRS, corrección con SymPy y 172 fichas de derivadas, integrales, parciales y EDOs." width="100%"></picture></a><br><a href="https://github.com/RicardoeeE/calculus-daily"><b>Código</b></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://github.com/RicardoeeE/deskglance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/deskglance-dark.svg"><img src="assets/tarjetas/deskglance-light.svg" alt="DeskGlance: Widgets en el espacio libre del escritorio de Windows 11: baterías (Logitech sin G HUB), sistema y uso de Claude Code." width="100%"></picture></a><br><a href="https://github.com/RicardoeeE/deskglance"><b>Código</b></a></td>
+<td width="50%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/math-plotter-dark.svg"><img src="assets/tarjetas/math-plotter-light.svg" alt="math-plotter: EDO con RK4 y eventos, raíces por bisección y Newton, integración de Gauss-Legendre y exportación de resultados." width="100%"></picture></td>
+</tr>
+</table>
 
 <sub>Lo marcado como «próximamente» lo abro cuando está listo y documentado.</sub>
 
