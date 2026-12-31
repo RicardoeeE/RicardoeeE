@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="226" viewBox="0 0 400 226" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="399" height="225" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="28" cy="32" r="5" fill="#8b949e"/>
+<text x="40" y="37" font-size="12" letter-spacing="1" fill="#8b949e">HERRAMIENTAS</text>
+<rect x="309" y="18" width="71" height="24" rx="12" fill="none" stroke="#3fb950"/><text x="344" y="35" font-size="12" text-anchor="middle" fill="#3fb950">Público</text>
+<text x="24" y="76" font-size="20" font-weight="700" fill="#e6edf3">Voice Study Desk</text>
+<text x="24" y="106" font-size="15" fill="#8b949e">La pizarra y los apuntes a la vista durante</text>
+<text x="24" y="128" font-size="15" fill="#8b949e">las llamadas de estudio con Claude Code. En</text>
+<text x="24" y="150" font-size="15" fill="#8b949e">pruebas.</text>
+<text x="24" y="208" font-size="12" fill="#8b949e">Claude Code  ·  Python  ·  HTML</text>
+</svg>
