@@ -4,8 +4,9 @@
 <text x="40" y="37" font-size="12" letter-spacing="1" fill="#59636e">HERRAMIENTAS</text>
 <rect x="309" y="18" width="71" height="24" rx="12" fill="none" stroke="#1a7f37"/><text x="344" y="35" font-size="12" text-anchor="middle" fill="#1a7f37">Público</text>
 <text x="24" y="76" font-size="20" font-weight="700" fill="#1f2328">Voice Study Desk</text>
-<text x="24" y="106" font-size="15" fill="#59636e">La pizarra y los apuntes a la vista durante</text>
-<text x="24" y="128" font-size="15" fill="#59636e">las llamadas de estudio con Claude Code. En</text>
-<text x="24" y="150" font-size="15" fill="#59636e">pruebas.</text>
+<text x="24" y="106" font-size="15" fill="#59636e">Una pizarra para Claude Code: explica una</text>
+<text x="24" y="128" font-size="15" fill="#59636e">duda paso a paso junto a tus apuntes.</text>
+<text x="24" y="150" font-size="15" fill="#59636e">También para organizar el día o comparar</text>
+<text x="24" y="172" font-size="15" fill="#59636e">compras.</text>
 <text x="24" y="208" font-size="12" fill="#59636e">Claude Code  ·  Python  ·  HTML</text>
 </svg>
